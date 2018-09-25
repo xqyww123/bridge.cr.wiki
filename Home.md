@@ -79,6 +79,8 @@ u2 = MessagePack::Unpacker.new s2
 puts "Name of the dog is #{u2.unpack}"
 ```
 
+You can run the code on your computer. They locate in [spec/example/simple.cr & spec/example/simple.rb](https://github.com/xqyww123/bridge.cr/tree/master/spec/example/).
+
 ### Detail
 
 Bridge consists two parts : `Host` & `Driver`.
